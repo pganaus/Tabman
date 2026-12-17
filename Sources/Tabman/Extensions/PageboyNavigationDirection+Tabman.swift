@@ -18,6 +18,8 @@ extension PageboyViewController.NavigationDirection {
             return .none
         case .reverse:
             return .reverse
+        @unknown default:
+            return .none
         }
     }
 }
